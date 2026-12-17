@@ -1,0 +1,5 @@
+age=int(input("Enter your age: "))
+print("Age: ",age)
+age1=input("Enter your age: ")
+print("Age: ",type(age1))
+print("First_Age: ",type(age))

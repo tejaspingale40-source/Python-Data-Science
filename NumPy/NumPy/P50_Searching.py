@@ -1,0 +1,9 @@
+#Find values greater than 30
+
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50])
+
+result = np.where(arr > 30)
+
+print(result)

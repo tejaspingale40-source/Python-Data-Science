@@ -1,0 +1,85 @@
+
+<@> Complete responsibility of data_manager.py
+
+ 1. Load CSV dataset.
+ 2. Check and remove duplicates.
+ 3. Convert data types.
+ 4. Handle missing values.
+ 5. Remove invalid records.
+ 6. Calculate yield.
+ 7. Return cleaned DataFrame.
+ 
+<@>Complete responsibility of analysis.py
+
+	It answers questions such as:
+	- Which crop has the highest production?
+	- Which season has the highest average yield?
+	- What is the average production?
+	- How are rainfall and temperature related to yield?
+	
+<@>Complete responsibility of visualization.py
+
+     This file doesn't perform machine learning. 
+	 It only generates graphical representations of the data.	
+
+
+<@>Complete responsibility of model.py
+	- Select features and target.
+	- Preprocess numerical and categorical data.
+	- Split training and testing data.
+	- Train Linear Regression.
+	- Evaluate the model.
+- Predict yield using user input.
+
+
+4. Complete function creation and calling flow
+This is particularly important for understanding how the files communicate.
+
+There are 11 main functions in your project.
+
+Function calling diagram
+
+main()
+
+Created in main.py
+
+Initial data preparation
+
+data_manager.py
+
+load_data()
+
+Reads CSV and returns raw DataFrame
+
+clean_data(raw)
+
+Returns cleaned DataFrame
+
+Cleaned DataFrame is passed to the selected function
+
+analysis.py
+
+Four functions
+- display_summary()
+- crop_wise_production()
+- seasonal_yield()
+- rainfall_temperature_analysis()
+visualization.py
+
+Three functions
+- plot_crop_production()
+- plot_seasonal_yield()
+- plot_rainfall_vs_yield()
+model.py
+
+train_yield_model(df)
+
+Trains and returns model
+
+predict_yield(model)
+
+Uses trained model to predict yield
+
+One important point: main() directly calls the functions in the other modules. The functions in analysis.py and visualization.py do not call each other in this implementation.	 
+	 
+	 

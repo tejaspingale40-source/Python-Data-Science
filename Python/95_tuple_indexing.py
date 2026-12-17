@@ -1,0 +1,11 @@
+t=(10,20,30,40,50,60,70,80)
+print(t)
+
+print(t[-2])
+print(t[:])
+print(t[::])
+print(t[:2])
+print(t[:-3])
+print(t[3:5])
+print(t[:-4])
+print(t[-4:-1])

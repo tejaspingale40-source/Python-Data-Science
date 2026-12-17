@@ -1,0 +1,13 @@
+********** STUDENT MARKSHEET **********
+Student Name:Sudip Kolpe
+Roll Number:35
+---------------------------------------
+Python: 80
+Java: 60
+DBMS: 60
+Statistics: 70
+English: 80
+----------------------------------------
+Total Marks: 350/500
+Percentage: 70.0%
+Grade: B

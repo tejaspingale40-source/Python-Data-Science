@@ -1,0 +1,5 @@
+a=float(input("Enter First number: "))
+b=float(input("Enter Second number: "))
+print("Addition of two numbers is: ", a+b)
+# print(type(a))
+# print(type(b))

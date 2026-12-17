@@ -1,0 +1,3 @@
+import pandas as pd
+marks=pd.Series([78,85,92,67])
+print(marks)
